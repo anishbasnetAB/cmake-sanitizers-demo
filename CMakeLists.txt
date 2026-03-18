@@ -10,8 +10,10 @@ add_executable(my_program # name of executable, and only include these below fil
     analyzer.cpp
 )
 
+#low cost so all the time
 target_compile_options(my_program PRIVATE -Wall -Wextra) # catches warnings from the executable
 
+#high cost so only in development
 # Enable memory and undefined behavior sanitizers with debug symbols in Debug mode
 if(CMAKE_BUILD_TYPE STREQUAL "Debug")
     # Inject sanitizer checks at compile time and link sanitizer runtime at link time
