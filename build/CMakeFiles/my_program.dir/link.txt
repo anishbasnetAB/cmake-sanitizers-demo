@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names -fsanitize=address,undefined CMakeFiles/my_program.dir/main.cpp.o CMakeFiles/my_program.dir/analyzer.cpp.o -o my_program

@@ -1,0 +1,3 @@
+/Users/theanishbasnet/Documents/C++ 2.0/Number Analyzer/build/CMakeFiles/my_program.dir
+/Users/theanishbasnet/Documents/C++ 2.0/Number Analyzer/build/CMakeFiles/edit_cache.dir
+/Users/theanishbasnet/Documents/C++ 2.0/Number Analyzer/build/CMakeFiles/rebuild_cache.dir
